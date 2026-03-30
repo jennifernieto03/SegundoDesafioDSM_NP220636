@@ -31,7 +31,7 @@ Puedes ver el funcionamiento completo de la aplicación en el siguiente enlace:
 1. Clonar el repositorio:
 
 ```
-git clone https://github.com/TU_USUARIO/PrimerDesafioDSM1.git
+git clone https://github.com/TU_USUARIO/SegundoDesafioDSM_NP220636.git
 ```
 
 2. Abrir en Android Studio
