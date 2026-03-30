@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1952056851",
+    "project_id": "travelagencyapp-e2df0",
+    "storage_bucket": "travelagencyapp-e2df0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1952056851:android:ec098f336066c3e6ec61e6",
+        "android_client_info": {
+          "package_name": "com.example.travelagencyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO9cYQMNfn0IZC6LEYIxUffNdy8OO_CEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
